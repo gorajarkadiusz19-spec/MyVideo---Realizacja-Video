@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyVideo – Filmowiec</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #111;
+      color: #f5f5f5;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #000;
+      padding: 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      margin-top: 0.5rem;
+    }
+    nav a {
+      color: #f5c518;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #f5c518;
+    }
+    header p {
+      margin-top: 0.3rem;
+      font-size: 1rem;
+      color: #aaa;
+    }
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #f5c518;
+      border-bottom: 2px solid #f5c518;
+      display: inline-block;
+      padding-bottom: 0.5rem;
+    }
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      min-width: 100%;
+      flex-shrink: 0;
+    }
+    .video-card {
+      background: #1c1c1c;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transform: translateY(30px);
+      opacity: 0;
+      transition: transform 0.6s ease, opacity 0.6s ease;
+    }
+    .video-card.visible {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .video-card:hover {
+      transform: scale(1.03);
+    }
+    .video-card iframe, .video-card video {
+      width: 100%;
+      height: 180px;
+      display: block;
+    }
+    .video-card h3 {
+      margin: 1rem;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+    .video-card p {
+      margin: 0 1rem 1rem;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    form input, form textarea {
+      padding: 0.8rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    form button {
+      background-color: #f5c518;
+      color: #000;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    form button:hover {
+      background-color: #d4a713;
+    }
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 1.5rem;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MyVideo</h1>
+    <p>Profesjonalne filmy – od reelsów po materiały na YouTube</p>
+    <nav>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section id="o-mnie">
+    <h2>O mnie</h2>
+    <p>
+      Cześć! Nazywam się [Twoje imię] i zajmuję się tworzeniem filmów, które przyciągają uwagę i budują emocje.
+      Specjalizuję się w produkcji krótkich form jak reelsy, jak i dłuższych materiałów na YouTube czy reklamy.
+      Z pasją opowiadam historie obrazem i dźwiękiem.
+    </p>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+
+    <h3>🎬 Reelsy</h3>
+    <div class="portfolio">
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/ScMzIvxBSi4" frameborder="0" allowfullscreen></iframe><h3>Reels #1</h3><p>Krótka forma promocyjna.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/tgbNymZ7vqY" frameborder="0" allowfullscreen></iframe><h3>Reels #2</h3><p>Dynamiczny montaż wydarzenia.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID3" frameborder="0" allowfullscreen></iframe><h3>Reels #3</h3><p>Kreatywny montaż promocyjny.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID4" frameborder="0" allowfullscreen></iframe><h3>Reels #4</h3><p>Film z wydarzenia specjalnego.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID11" frameborder="0" allowfullscreen></iframe><h3>Reels #5</h3><p>Relacja z eventu.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID12" frameborder="0" allowfullscreen></iframe><h3>Reels #6</h3><p>Dynamiczny materiał promocyjny.</p></div>
+    </div>
+
+    <h3>📺 YouTube</h3>
+    <div class="portfolio">
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe><h3>YT #1</h3><p>Pełnowymiarowy materiał na kanał YouTube.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/oHg5SJYRHA0" frameborder="0" allowfullscreen></iframe><h3>YT #2</h3><p>Film instruktażowy z realizacji projektu.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID5" frameborder="0" allowfullscreen></iframe><h3>YT #3</h3><p>Reportaż z wydarzenia.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID6" frameborder="0" allowfullscreen></iframe><h3>YT #4</h3><p>Wywiad i kulisy produkcji.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID13" frameborder="0" allowfullscreen></iframe><h3>YT #5</h3><p>Film podróżniczy.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID14" frameborder="0" allowfullscreen></iframe><h3>YT #6</h3><p>Film kulinarny.</p></div>
+    </div>
+
+    <h3>🎥 Inne realizacje</h3>
+    <div class="portfolio">
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID7" frameborder="0" allowfullscreen></iframe><h3>Reklama</h3><p>Spot reklamowy dla klienta.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID8" frameborder="0" allowfullscreen></iframe><h3>Teledysk</h3><p>Produkcja muzyczna.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID9" frameborder="0" allowfullscreen></iframe><h3>Film korporacyjny</h3><p>Materiały dla biznesu.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID10" frameborder="0" allowfullscreen></iframe><h3>Dokument</h3><p>Produkcja filmowa typu dokumentalnego.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID15" frameborder="0" allowfullscreen></iframe><h3>Film artystyczny</h3><p>Eksperymentalna forma filmowa.</p></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VIDEO_ID16" frameborder="0" allowfullscreen></iframe><h3>Relacja z koncertu</h3><p>Multimedialna realizacja muzyczna.</p></div>
+    </div>
+
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Masz pytania lub chcesz współpracować? Wypełnij formularz, a skontaktuję się z Tobą.</p>
+    <form action="https://formspree.io/f/mayvlzkn" method="POST">
+      <input type="hidden" name="_replyto" value="gorajarkadiusz19@gmail.com">
+      <input type="text" name="name" placeholder="Twoje imię" required>
+      <input type="email" name="email" placeholder="Twój email" required>
+      <textarea name="message" rows="5" placeholder="Twoja wiadomość" required></textarea>
+      <button type="submit">Wyślij</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 MyVideo – Wszystkie prawa zastrzeżone
+  </footer>
+
+  <script>
+    // Animacje fade-in przy przewijaniu
+    const cards = document.querySelectorAll('.video-card');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    cards.forEach(card => observer.observe(card));
+  </script>
+</body>
+</html>
